@@ -1,18 +1,24 @@
 {
   "name": "fund-quest",
   "version": "1.0.0",
-  "description": "<div align=\"center\">",
-  "main": "index.js",
+  "description": "Decentralized NFT Crowdfunding Platform",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "forge build",
+    "test": "forge test",
+    "test:gas": "forge test --gas-report",
+    "coverage": "forge coverage",
+    "deploy:local": "forge script script/Deploy.s.sol --rpc-url localhost",
+    "deploy:testnet": "forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --verify",
+    "format": "forge fmt",
+    "lint": "solhint 'src/**/*.sol'"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sggmico/fund-quest.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["nft", "crowdfunding", "web3", "defi"],
+  "author": "sggmico",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/sggmico/fund-quest/issues"
   },

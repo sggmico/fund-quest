@@ -55,4 +55,5 @@ gas-report.txt
 *.local*
 
 # Claude Code
+.claude
 CLAUDE.md

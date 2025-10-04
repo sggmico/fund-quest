@@ -199,7 +199,7 @@ project.vote(proposalId, true); // true 表示支持
 
 ```
 FundQuest/
-├── src/
+├── contracts/
 │   ├── core/              # 核心合约
 │   ├── modules/           # 功能模块
 │   ├── libraries/         # 工具库
